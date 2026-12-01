@@ -1,5 +1,11 @@
 **English** | [中文](https://p3terx.com/archives/build-openwrt-with-github-actions.html)
 
+Target System (MediaTek Ralink MIPS)  ---> 
+
+Subtarget (MT7620 based boards)  --->
+
+Target Profile (Phicomm K2 v22.5 or newer)  --->
+
 # Actions-OpenWrt
 
 [![LICENSE](https://img.shields.io/github/license/mashape/apistatus.svg?style=flat-square&label=LICENSE)](https://github.com/P3TERX/Actions-OpenWrt/blob/master/LICENSE)
